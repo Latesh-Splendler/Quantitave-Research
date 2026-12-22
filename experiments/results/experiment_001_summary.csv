@@ -1,0 +1,12 @@
+,0
+total_candles,43201.0
+valid_returns,43200.0
+up_percentage,50.15509259259259
+down_percentage,49.844907407407405
+flat_percentage,0.0
+mean_return,1.0417156796043721e-06
+median_return,3.764527244775167e-06
+standard_deviation,0.0010346848424992409
+skewness,-0.00969625733785208
+excess_kurtosis,0.011777498667056907
+jarque_bera_pvalue,0.6292030941162748
